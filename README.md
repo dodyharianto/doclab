@@ -1,0 +1,31 @@
+
+# DocLab
+
+DocLab is a multimodal document understanding project that examines how Vision Language Models (VLM) can extract factual information from complex documents while providing verifiable visual evidence.
+
+### Objective
+
+Can fine-tuning improve VLM ability to:
+
+- Extract information from complex document layouts.
+- Interpret charts and tables.
+- Localize supporting visual evidence.
+- Produce answers grounded by evidence while stops when there is no enough evidence.
+
+### Project Plan
+
+1. Establish a pretrained VLM baseline.
+2. Develop a document-level evaluation dataset.
+3. Implement parameter-efficient fine-tuning using QLoRA.
+4. Compare baseline and fine-tuned model performance.
+5. Analyze failure cases and generalization.
+
+### Tech Stack
+
+- Python
+- PyTorch
+- Hugging Face Transformers
+- Qwen2.5-VL
+- PEFT / QLoRA
+- Pydantic
+- Streamlit
