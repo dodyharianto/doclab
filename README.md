@@ -12,6 +12,27 @@ Can fine-tuning improve VLM ability to:
 - Localize supporting visual evidence.
 - Produce answers grounded by evidence while stops when there is no enough evidence.
 
+### Project Structure
+
+```text
+doclab/
+├── app/                     # Application entry point
+├── data/
+│   ├── annotations/         # Benchmark annotations
+│   └── raw/                 # Source documents
+├── notebooks/               # Baseline experiments and evaluation notebooks
+├── scripts/                 # Utility and pipeline scripts
+├── src/doclab/
+│   ├── ingestions/          # PDF ingestion implementation
+│   ├── schemas/             # Pydantic and document data models
+│   └── __init__.py
+├── tests/
+│   └── test_pdf.py
+├── pyproject.toml
+├── requirements.txt
+└── README.md
+```
+
 ### Project Plan
 
 1. Establish a pretrained VLM baseline.
